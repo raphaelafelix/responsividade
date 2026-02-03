@@ -1,0 +1,8 @@
+body a{
+    text-decoration: none;
+    color: rgb(158, 91, 221);
+    display: flex;
+    flex-direction: column;
+    font-size: 30px;
+    padding:15px;
+}

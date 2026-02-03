@@ -1,0 +1,42 @@
+/* exercício 1 */
+
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.topo{
+    background:#261142;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.conteudo{
+    display:flex;
+    gap:20px;
+    padding: 20px;
+}
+
+.card{
+    background: #a89df3;
+    padding:30px;
+    flex:1;
+    text-align: center;
+}
+
+@media (max-width: 768px){
+    .conteudo{
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px){
+    body{
+        background-color: #edd8d8;
+    }
+    .card{
+        font-size: 14px;
+        padding: 20px;
+    }
+}

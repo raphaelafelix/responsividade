@@ -1,0 +1,33 @@
+.cards{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap:20px;
+}
+
+.item{
+    background: #e497c6;
+    padding:30px;
+    text-align: center;
+}
+
+.botao{
+    flex:1;
+    padding: 50px;
+}
+/* pra tablet */
+@media (max-width: 900px){
+    .cards{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* pra mobile */
+@media (max-width: 600px){
+    .cards{
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .botao{
+        padding: 10px;
+    }
+}

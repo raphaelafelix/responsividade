@@ -1,0 +1,27 @@
+.cards{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap:20px;
+}
+
+.item{
+    background: #9e8ee7;
+    padding:30px;
+    text-align: center;
+}
+
+/* pra tablet */
+@media (max-width: 900px){
+    .cards{
+        grid-template-columns: 100%;
+    }
+}
+
+
+/* pra mobile */
+@media (max-width: 500px){
+    .cards{
+        grid-template-columns: 50%;
+    }
+}
+
